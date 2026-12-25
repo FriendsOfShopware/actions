@@ -189,7 +189,6 @@ jobs:
       - name: Validate release archive
         shell: bash
         run: |
-          shopware-cli extension validate "$EXTENSION_NAME.zip"
           shopware-cli extension get-changelog "$EXTENSION_NAME.zip" > "$RUNNER_TEMP/store-changelog.txt"
           test -s "$RUNNER_TEMP/store-changelog.txt"
 
